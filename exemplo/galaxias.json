@@ -1,0 +1,22 @@
+{
+  "galaxies": [
+    {
+      "name": "Andromeda",
+      "type": "SA(s)b",
+      "distance_mly": 2.54,
+      "diameter_ly": 152000
+    },
+    {
+      "name": "Messier 87",
+      "type": "E0-1",
+      "distance_mly": 53.5,
+      "diameter_ly": 132000
+    },
+    {
+      "name": "Large Magellanic Cloud",
+      "type": "Irr",
+      "distance_mly": 0.163,
+      "diameter_ly": 14000
+    }
+  ]
+}
